@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","7565","Remove item updates cart correctly","Chromium","2026-02-20","passed","2026-02-20","","edgecase.spec.ts","",""
+"","2582","Invalid user login","Chromium","2026-02-20","passed","2026-02-20","Login Tests","validlogin.spec.ts","",""
+"","7897","Invalid user login","Chromium","2026-02-20","passed","2026-02-20","Login Tests","invalidlogin.spec.ts","",""
+"","7502","Add two products to cart","Chromium","2026-02-20","passed","2026-02-20","","cart.spec.ts","",""
+"","7441","Checkout happy path","Chromium","2026-02-20","passed","2026-02-20","","checkout.spec.ts","",""
+"","2875","Validate price sorting low to high","Chromium","2026-02-20","passed","2026-02-20","","sort.spec.ts","",""
